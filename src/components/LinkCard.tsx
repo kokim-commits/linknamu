@@ -15,7 +15,7 @@ export default function LinkCard({ id, title, url }: LinkItem) {
       rel="noopener noreferrer"
       onClick={recordClick}
       onAuxClick={(e) => e.button === 1 && recordClick()}
-      className="block w-full rounded-xl border border-gray-300 bg-white px-4 py-4 text-center font-medium shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-gray-700 dark:bg-gray-900"
+      className="block w-full rounded-2xl border border-white/70 bg-white/45 px-6 py-[1.125rem] text-center font-medium shadow-[0_8px_24px_-12px_rgba(154,82,32,0.25)] backdrop-blur-xl transition duration-200 hover:-translate-y-0.5 hover:bg-white/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 motion-reduce:transform-none motion-reduce:transition-none dark:border-white/10 dark:bg-white/5 dark:hover:bg-white/10"
     >
       {title}
     </a>

@@ -1,3 +1,24 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  /* 배경은 화면에 고정해 스크롤해도 그라데이션이 끊기지 않게 합니다. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(40rem 30rem at 85% 20%, rgb(255 196 156 / 0.45), transparent 70%),
+      radial-gradient(35rem 30rem at 10% 80%, rgb(255 214 170 / 0.5), transparent 70%),
+      linear-gradient(165deg, #fdf9f0 0%, #fcefe0 50%, #fadcc6 100%);
+  }
+
+  .dark body::before {
+    background:
+      radial-gradient(40rem 30rem at 85% 20%, rgb(180 100 60 / 0.22), transparent 70%),
+      radial-gradient(35rem 30rem at 10% 80%, rgb(160 110 60 / 0.18), transparent 70%),
+      linear-gradient(165deg, #1c1816 0%, #221b17 50%, #2b201a 100%);
+  }
+}
